@@ -1,0 +1,6 @@
+{
+  "name": "Snake & Music Player",
+  "description": "A dark neon Snake game with an integrated demo music player including play/pause/skip controls, volume adjustment, and a dynamic progress bar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
